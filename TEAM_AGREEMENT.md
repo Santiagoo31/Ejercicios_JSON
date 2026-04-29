@@ -6,7 +6,7 @@ Este documento establece las reglas de convivencia, comunicación y estándares 
 | Nombre | Rol | Usuario de GitHub |
 | :--- | :--- | :--- |
 | [Santiago Orozco Gomez] | Líder (Arquitecto) | `@Santiagoo31` |
-| [Nombre del Aprendiz 2] | Desarrollador | `@usuario2` |
+| [Andres Dulcey] | Desarrollador | `@andresdulcey417-ship-it` |
 | [Nombre del Aprendiz 3] | Desarrollador | `@usuario3` |
 
 ## 2. Canales de Comunicación
