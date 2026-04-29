@@ -7,7 +7,7 @@ Este documento establece las reglas de convivencia, comunicación y estándares 
 | :--- | :--- | :--- |
 | [Santiago Orozco Gomez] | Líder (Arquitecto) | `@Santiagoo31` |
 | [Andres Dulcey] | Desarrollador | `@andresdulcey417-ship-it` |
-| [Nombre del Aprendiz 3] | Desarrollador | `@usuario3` |
+| [Deivy Acosta] | Desarrollador | `@DeivyAcosta1523-pixel` |
 
 ## 2. Canales de Comunicación
 Para mantener el orden y separar lo profesional de lo personal, usaremos los siguientes canales:
